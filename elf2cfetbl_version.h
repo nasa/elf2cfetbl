@@ -28,7 +28,7 @@
 /*
  * Development Build Macro Definitions
  */
-#define ELF2CFETBL_BUILD_NUMBER   1 /*!< @brief Number of commits since baseline */
+#define ELF2CFETBL_BUILD_NUMBER   2
 #define ELF2CFETBL_BUILD_BASELINE "v7.0.2"
 #define ELF2CFETBL_BUILD_CODENAME "Draco" /**< @brief: Development: Code name for the current build */
 
